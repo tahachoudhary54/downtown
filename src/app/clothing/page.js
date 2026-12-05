@@ -42,7 +42,7 @@ export default async function ClothingPage() {
             return (
             <Link key={`${cat.id || cat._id || index}`} href={`/clothing/${cat.slug}`} className={styles.editorialCard} style={{ textDecoration: 'none' }}>
               <div className={styles.editorialImageWrapper}>
-                <Image src={imgSrc} alt={cat.name} fill className={styles.editorialImage} style={{ objectFit: 'cover' }} />
+                <Image src={imgSrc} alt={cat.name} fill sizes="(max-width: 768px) 50vw, 25vw" className={styles.editorialImage} style={{ objectFit: 'cover' }} />
               </div>
               <div className={styles.editorialContent}>
                 <h3 className={styles.editorialTitle}>{cat.name}</h3>

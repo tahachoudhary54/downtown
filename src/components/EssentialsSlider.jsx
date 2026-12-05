@@ -161,7 +161,7 @@ export default function EssentialsSlider({ initialSettings }) {
             {extendedCategories.map((cat, index) => (
               <div key={`${cat.id}-${index}`} className={styles.editorialCard}>
                 <div className={styles.editorialImageWrapper}>
-                  <Image src={cat.img} alt={cat.name} fill className={styles.editorialImage} draggable={false} />
+                  <Image src={cat.img} alt={cat.name} fill sizes="(max-width: 768px) 70vw, 25vw" className={styles.editorialImage} draggable={false} />
                 </div>
                 <div className={styles.editorialContent}>
                   <h3 className={styles.editorialTitle}>{cat.name}</h3>

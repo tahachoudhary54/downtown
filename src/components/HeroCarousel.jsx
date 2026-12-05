@@ -27,6 +27,7 @@ export default function HeroCarousel() {
           src={img}
           alt={`Premium Fashion ${index + 1}`}
           fill
+          sizes="100vw"
           priority={index === 0}
           className={`${styles.heroCarouselImage} ${index === currentIndex ? styles.active : ''}`}
         />

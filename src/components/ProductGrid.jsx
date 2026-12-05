@@ -59,7 +59,7 @@ const { isSaleValid, originalPriceStr, salePriceStr } = getSalePricing({ ...item
         )}
 
         <div className={styles.productImageWrapper} style={{ borderTopLeftRadius: '20px', borderTopRightRadius: '20px' }}>
-          <Image src={item.img} alt={item.name} fill className={`${styles.productImage} ${effectiveLiveStock === 0 ? styles.premiumOutOfStockImage : ''}`} />
+          <Image src={item.img} alt={item.name} fill sizes="(max-width: 768px) 50vw, 25vw" className={`${styles.productImage} ${effectiveLiveStock === 0 ? styles.premiumOutOfStockImage : ''}`} />
           
           {/* Status Badge over Image (New Arrival) */}
           {showStatusBadges && badgeText && (

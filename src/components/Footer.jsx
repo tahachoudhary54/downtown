@@ -10,7 +10,7 @@ export default function Footer() {
         <div>
           <div className={styles.logo} style={{ alignItems: 'flex-start', marginTop: '-10px' }}>
             <Link href="/">
-              <Image src="/logo-horizontal-v2.png" alt="Downtown Boutique" width={160} height={40} style={{ objectFit: 'contain', filter: 'invert(1) brightness(0.2)' }} />
+              <Image src="/logo-horizontal-v2.png" alt="Downtown Boutique" width={160} height={40} style={{ width: 'auto', height: 'auto', objectFit: 'contain', filter: 'invert(1) brightness(0.2)' }} />
             </Link>
           </div>
           <p>Elevating everyday fashion with premium materials and sophisticated designs tailored for the modern individual.</p>

@@ -38,6 +38,7 @@ export default function LiveSeasonalBanner({ initialSettings }) {
           src={seasonalSettings.image} 
           alt={seasonalSettings.title.replace('\n', ' ')} 
           fill 
+          sizes="(max-width: 768px) 100vw, 50vw"
           style={{ objectFit: 'cover', objectPosition: 'center' }} 
         />
       </div>

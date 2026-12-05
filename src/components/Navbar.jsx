@@ -162,7 +162,7 @@ export default function Navbar() {
           {/* Logo in Left */}
           <div className={styles.logo}>
             <Link href="/">
-              <Image src="/logo-horizontal-v2.png" alt="MEN'S" width={140} height={34} style={{ objectFit: 'contain', filter: 'brightness(0) invert(1)' }} priority />
+              <Image src="/logo-horizontal-v2.png" alt="MEN'S" width={140} height={34} style={{ width: 'auto', height: 'auto', objectFit: 'contain', filter: 'brightness(0) invert(1)' }} priority />
             </Link>
           </div>
           

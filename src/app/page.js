@@ -139,6 +139,7 @@ export default async function Home() {
               src="/our_story_lifestyle.png" 
               alt="Downtown Boutique Lifestyle" 
               fill 
+              sizes="(max-width: 768px) 100vw, 50vw"
               className={styles.ourStoryImage} 
             />
           </div>

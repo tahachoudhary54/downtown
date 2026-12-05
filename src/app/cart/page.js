@@ -22,6 +22,7 @@ function CartItem({ item, updateQuantity, removeFromCart }) {
           src={itemImage}
           alt={item.product.name}
           fill
+          sizes="120px"
           style={{ objectFit: "cover", filter: liveStock === 0 ? 'grayscale(20%)' : 'none' }}
         />
         {liveStock === 0 && (

@@ -32,7 +32,7 @@ export default function LoadingScreen({ isAppReady }) {
           alt="Downtown Boutique"
           width={240}
           height={60}
-          style={{ objectFit: 'contain', filter: 'brightness(0) invert(1)', opacity: 0.8 }}
+          style={{ width: 'auto', height: 'auto', objectFit: 'contain', filter: 'brightness(0) invert(1)', opacity: 0.8 }}
           priority
         />
         {/* Shimmer Effect */}

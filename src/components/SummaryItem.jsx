@@ -20,7 +20,7 @@ export default function SummaryItem({ item }) {
     <div className={styles.summaryItem}>
       <div className={styles.productImageWrapper}>
         <div className={styles.productImageContainer}>
-          <Image src={itemImage} alt={product.name} fill style={{ objectFit: 'cover' }} />
+          <Image src={itemImage} alt={product.name} fill sizes="80px" style={{ objectFit: 'cover' }} />
         </div>
         <span className={styles.quantityBadge}>{item.quantity}</span>
         {/* Badges - only show at checkout */}

@@ -124,7 +124,7 @@ export default function ProductDisplayClient({ product }) {
                       borderRadius: '8px', overflow: 'hidden'
                     }}
                   >
-                    <Image src={img} alt={`${product.name} view ${idx + 1}`} fill style={{ objectFit: 'cover' }} />
+                    <Image src={img} alt={`${product.name} view ${idx + 1}`} fill sizes="80px" style={{ objectFit: 'cover' }} />
                   </div>
                 ))}
               </div>

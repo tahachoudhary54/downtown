@@ -71,6 +71,7 @@ export default function LuxurySaleBanner({ initialSettings }) {
           src={seasonalSettings.image || '/hero_bg.png'}
           alt={mainTitle}
           fill
+          sizes="(max-width: 768px) 100vw, 50vw"
           priority
           className={styles.heroImage}
         />
